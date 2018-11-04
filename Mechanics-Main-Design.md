@@ -8,6 +8,7 @@
 
 -time taken to complete (leaderboard for each level) 
 
+## Design
 -1st tutorial level only has jump skill 
 
 adding DNA changes appearance of ball 
